@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #F7F7F7;
+    height: 100vh;
+    width: 100%;
+    font-family: sans-serif;
+}
+
+main {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+aside { 
+    width: 25%; 
+    height: 100%;
+    background-color: #ECEBF0;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #434947;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border: 2px solid #B5B4B9;
+    letter-spacing: 3px;
+    margin: 0; 
+}
+
+.contenedorderecha {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.HeaderCSS {
+    width: 100%;
+    height: 300px;
+    background-color: #E8E9EE;
+    border-radius: 10px;
+    border: 2px solid #B5B4B9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0; 
+    color: #434947;
+    font-size: 2rem;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.BoxesContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+    flex: 1;
+}
+
+.BoxesCSS {
+    flex: 1; 
+    background-color: #DADEE1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 200px;
+    border-radius: 10px;
+    border: 2px solid #B5B4B9;
+    overflow: hidden;
+    text-align: center;
+    color: #78827E;
+}
+
+.BoxesCSS h1 {
+    margin: auto;
+    font-size: 1.2rem;
+    color: #434947;
+}
+
+.BoxesCSS section:last-child {
+    background-color: #ffffff;
+    padding: 10px;
+    border-top: 1px solid #e0d6c4;
+    width: 100%;
+    height: 80px;
+}
+
+.BoxesCSS h3 {
+    margin: 0;
+    font-size: 1rem;
+    color: #67736F;
+    font-weight: normal;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-align: center;
+}
